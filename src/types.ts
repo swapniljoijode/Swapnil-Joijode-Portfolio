@@ -18,6 +18,7 @@ export interface Profile {
   title: string;
   location: string;
   availability: string;
+  openTo: string[];
   email: string;
   linkedinUrl: string;
   linkedinLabel: string;
