@@ -196,7 +196,7 @@ export default function ExperienceView() {
               <span className="text-[10px] uppercase font-bold text-slate-300">OPEN TO ROLES</span>
             </div>
             <div className="text-[10px] text-brand-muted">
-              <span className="text-brand-primary-bright font-bold">{PROFILE.location}</span>
+              <span className="text-brand-primary-bright font-bold">{PROFILE.openTo.join(' · ')}</span>
             </div>
           </div>
         </div>

@@ -17,8 +17,9 @@ import {
 export const PROFILE: Profile = {
   name: 'Swapnil Sanjay Joijode',
   title: 'Data & Analytics Engineer',
-  location: 'United Kingdom',
-  availability: 'Open to Data Engineer roles · UK',
+  location: 'Mumbai, India',
+  availability: 'Based in Mumbai · Open to roles in India, Dubai, Netherlands, USA, UK & Scotland',
+  openTo: ['India', 'Dubai', 'Netherlands', 'USA', 'UK', 'Scotland'],
   email: 'swapniljoijode22@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/swapniljoijode22',
   linkedinLabel: 'linkedin.com/in/swapniljoijode22',
