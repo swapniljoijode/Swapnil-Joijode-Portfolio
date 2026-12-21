@@ -77,7 +77,7 @@ export default function ExperienceView() {
           Engineering Scalable Data <span className="text-brand-primary-bright block sm:inline">Pipelines</span> &amp; Platforms.
         </h1>
         <p className="text-sm sm:text-base md:text-lg text-brand-muted max-w-3xl leading-relaxed">
-          3+ years building and hardening data systems across logistics, retail, and financial services — focused on reliability, governance, and clean, maintainable engineering.
+          4 years building and hardening data systems across logistics, retail, HR and payroll, and financial services, focused on reliability, governance, and clean, maintainable engineering.
         </p>
       </div>
 

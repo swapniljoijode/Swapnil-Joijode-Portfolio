@@ -27,7 +27,7 @@ npm run lint     # type-check with tsc
 index.html            # entry; title, meta, favicon
 public/               # static assets served at site root
   favicon.svg
-  Swapnil-Joijode-Resume.docx
+  Swapnil-Joijode-Resume.pdf
 src/
   main.tsx            # React entry
   App.tsx             # tab state + layout
