@@ -97,7 +97,7 @@ export default function ResumeModal({ onClose }: ResumeModalProps) {
             <div className="space-y-1.5 font-mono text-xs sm:text-right text-brand-muted">
               <p>AVAILABILITY: <span className="text-emerald-400">{PROFILE.availability}</span></p>
               <p>LINKEDIN: <span className="text-slate-200">{PROFILE.linkedinLabel}</span></p>
-              <p>UPDATED: <span className="text-slate-200">2026-06-01</span></p>
+              <p>UPDATED: <span className="text-slate-200">2026-12-21</span></p>
             </div>
           </div>
 

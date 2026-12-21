@@ -16,7 +16,7 @@ import {
 
 export const PROFILE: Profile = {
   name: 'Swapnil Sanjay Joijode',
-  title: 'Data Engineer',
+  title: 'Data & Analytics Engineer',
   location: 'United Kingdom',
   availability: 'Open to Data Engineer roles · UK',
   email: 'swapniljoijode22@gmail.com',
@@ -27,23 +27,23 @@ export const PROFILE: Profile = {
   resumeFile: '/Swapnil-Joijode-Resume.pdf',
   tagline: 'Turning unreliable pipelines into governed platforms teams can trust.',
   summary:
-    "Data Engineer with 3+ years of experience designing and maintaining ETL pipelines, data warehouse solutions, and scalable data workflows using SQL, Python, Airflow, Snowflake, and Databricks. Experienced in writing complex SQL queries, scripting automated data processing workflows, and implementing data quality measures to maintain data integrity across 2–3M+ records monthly. Skilled in data modelling, pipeline designs, workflow orchestration, and cross-functional collaboration across logistics, retail, and finance domains.",
+    'Data and Analytics Engineer with 4 years of experience building governed ELT pipelines, dimensional models and analytics-ready data products on Snowflake, Databricks and Microsoft Fabric across AWS and Azure. Builds dbt transformation layers, automated data quality controls and Git-based CI/CD releases, and delivers trusted semantic layers to Power BI and Tableau. Processes 2-3M+ records monthly, cut reconciliation defects from 70 to fewer than 15 per cycle and reduced source-to-curated latency from 24 hours to 20 minutes.',
 };
 
 export const QUICK_STATS: QuickStat[] = [
-  { label: 'Years in Data Engineering', value: '3+' },
-  { label: 'End-to-end pipelines shipped', value: '3' },
+  { label: 'Years in Data Engineering', value: '4' },
+  { label: 'Records processed monthly', value: '2-3M+' },
   { label: 'Governed KPIs delivered', value: '50+' },
 ];
 
 // Real architecture: how the tools actually connect end to end.
 export const PIPELINE_FLOW: FlowStage[] = [
-  { id: 'flow-1', label: 'Ingestion', detail: 'AWS S3 · Kafka · batch + near-real-time', iconName: 'Cloud' },
-  { id: 'flow-2', label: 'Orchestration', detail: 'Airflow DAGs · AWS Lambda', iconName: 'Workflow' },
-  { id: 'flow-3', label: 'Processing', detail: 'Spark · PySpark', iconName: 'Code' },
-  { id: 'flow-4', label: 'Transform & Warehouse', detail: 'dbt · Snowflake · Databricks', iconName: 'Database' },
-  { id: 'flow-5', label: 'Semantic Layer', detail: 'Kimball models · governed metrics', iconName: 'Layers' },
-  { id: 'flow-6', label: 'Consumption', detail: 'Power BI · Tableau · Looker', iconName: 'BarChart' },
+  { id: 'flow-1', label: 'Ingestion', detail: 'SQL Server · AWS S3 · REST APIs · CDC', iconName: 'Cloud' },
+  { id: 'flow-2', label: 'Orchestration', detail: 'Airflow DAGs · Azure Data Factory · AWS Lambda', iconName: 'Workflow' },
+  { id: 'flow-3', label: 'Processing', detail: 'Spark · Python · MERGE upserts', iconName: 'Code' },
+  { id: 'flow-4', label: 'Transform & Lakehouse', detail: 'dbt · Snowflake · Databricks · Microsoft Fabric', iconName: 'Database' },
+  { id: 'flow-5', label: 'Semantic Layer', detail: 'Medallion · star schemas · governed metrics', iconName: 'Layers' },
+  { id: 'flow-6', label: 'Consumption', detail: 'Power BI · Tableau', iconName: 'BarChart' },
 ];
 
 export const WORK_HISTORY: WorkHistoryItem[] = [
@@ -51,31 +51,35 @@ export const WORK_HISTORY: WorkHistoryItem[] = [
     id: 'exp-1',
     title: 'Data & Analytics Engineer',
     company: 'Kalven Group LLC',
-    location: 'Dallas, TX',
+    location: 'United States',
     period: 'Dec 2025 – Present',
     highlights: [
-      'Engineered modular, Airflow-orchestrated Spark and ELT workflows across Snowflake and Databricks processing 2–3M logistics records monthly, cutting reconciliation defects from ~70 to under 15 per cycle across 40+ stakeholders.',
-      'Architected reusable dbt transformation frameworks and governed data marts, standardising 50+ KPI definitions and reducing model delivery effort by 2–4 hours per request.',
-      'Refactored legacy batch workflows into maintainable Airflow DAGs, Spark jobs, and AWS Lambda pipelines, reducing end-to-end runtime from 90 to 55 minutes.',
-      'Implemented automated validation, schema tests, and source-freshness monitoring in Python, SQL, and dbt, cutting manual QA effort from 6–7 hours to 2–3 hours per cycle.',
-      'Analysed parcel-level data across 200+ hub and route combinations, surfacing delay clusters that drove routing changes and cut late deliveries on the five highest-risk routes by 18%.',
+      'Designed and maintained scalable ELT pipelines on Snowflake, Databricks and AWS orchestrated with Airflow, processing 2-3M logistics records monthly and reducing reconciliation defects from 70 to fewer than 15 per cycle.',
+      'Migrated 80+ SQL Server tables of 8-20M records each into a governed Microsoft Fabric lakehouse using medallion architecture, consolidating 3 platforms into one analytics environment.',
+      'Reduced source-to-curated latency from 24 hours to 20 minutes across 11 high-volume tables by replacing truncate-and-reload processing with CDC using Delta Change Data Feed and MERGE-based upserts.',
+      'Developed reusable dbt models and star-schema dimensional tables supporting 50+ KPI definitions across logistics and finance, giving analytics and downstream consumers one governed source of truth.',
+      'Cut query runtime on the primary fact table from 14 minutes to 95 seconds by redesigning physical layout with liquid clustering on dominant filter predicates and partition pruning.',
+      'Reduced reconciliation breaks between source and curated layers from 22 to 3 per cycle with sequence-number and watermark validation for out-of-order and missing change events.',
+      'Automated data quality checks, schema tests and freshness monitoring with dbt, SQL and Python, reducing manual QA effort from 6-7 hours to 2-3 hours per cycle.',
+      'Reduced time to certify a new dataset from 3 weeks to 4 days with a silver-to-gold promotion gate requiring lineage, a named owner, quality tests and a retention policy, reaching 100% metadata completeness across 140 curated tables enforced in CI.',
     ],
-    tags: ['AIRFLOW', 'SPARK', 'SNOWFLAKE', 'DATABRICKS', 'DBT', 'AWS'],
+    tags: ['SNOWFLAKE', 'DATABRICKS', 'MICROSOFT FABRIC', 'AIRFLOW', 'DBT', 'AWS'],
     isPresent: true,
   },
   {
     id: 'exp-2',
-    title: 'Data Analyst & Power BI Developer',
+    title: 'BI Engineer',
     company: 'Vision Group Retail Inc.',
-    location: 'Hauppauge, NY',
+    location: 'United States',
     period: 'Aug 2024 – Nov 2025',
     highlights: [
-      'Redesigned Snowflake dimensional models and semantic-layer inputs, shrinking model size from 10 GB to 1 GB and refresh time from 10 to 2 minutes across 500K+ records.',
-      'Enforced automated SQL and Python data-quality controls across 500K+ records per refresh, reducing source discrepancies from thousands to single-digit mismatches against Azure SQL baselines.',
-      'Deployed Python ETL services and dbt workflows through GitLab CI/CD with automated testing and rollback, eliminating 12+ manual reporting processes per quarter.',
-      'Delivered 50+ governed business metrics through Snowflake-integrated semantic models as a governed consumption tier.',
+      'Redesigned Snowflake dimensional models and Power BI semantic models, reducing model size from 10 GB to 1 GB and refresh time from 10 to 2 minutes across 500K+ records.',
+      'Built dbt transformation workflows, Python ETL pipelines in Azure Data Factory and curated data marts supporting merchandising and supply chain analytics.',
+      'Automated validation across 500K+ records per cycle using SQL and Python in Microsoft Fabric Dataflows Gen2, reducing source discrepancies from thousands to single-digit mismatches.',
+      'Standardised 50+ business metrics into governed reporting datasets and automated CI/CD workflows in Git, eliminating 12+ manual reporting processes per quarter.',
+      'Rebuilt a fragmented reporting pipeline spanning 4 cross-functional teams in under 2 weeks from diagnosis to deployment, removing manual handoffs that consumed 60+ hours per week.',
     ],
-    tags: ['SNOWFLAKE', 'DBT', 'POWER BI', 'GITLAB CI/CD', 'AZURE SQL'],
+    tags: ['SNOWFLAKE', 'DBT', 'POWER BI', 'AZURE DATA FACTORY', 'FABRIC'],
   },
   {
     id: 'exp-3',
@@ -84,62 +88,85 @@ export const WORK_HISTORY: WorkHistoryItem[] = [
     location: 'United States',
     period: 'Aug 2023 – Dec 2023',
     highlights: [
-      'Designed automated SQL and Python validation across 50K+ monthly HR and payroll records, cutting report error rate from 0.58% to 0.18% and holding SLA compliance across three consecutive cycles.',
-      'Automated checks that flagged discrepancies 3–5 days earlier than manual review, improving on-time monthly reporting.',
-      'Built star-schema data models for HR and finance, cutting dashboard rebuild requests by 40% through reusable models and self-service documentation.',
+      'Designed automated SQL and Python validation frameworks across 50K+ monthly HR and payroll records, reducing report error rates from 0.58% to 0.18%.',
+      'Built star-schema data models and reporting solutions for HR and finance stakeholders, reducing dashboard rebuild requests by 40%.',
+      'Developed SQL data quality checks that surfaced discrepancies 3-5 days earlier than manual reviews, improving monthly reporting delivery.',
     ],
-    tags: ['SQL', 'PYTHON', 'STAR SCHEMA', 'QA AUTOMATION'],
+    tags: ['SQL', 'PYTHON', 'STAR SCHEMA', 'DATA QUALITY'],
   },
   {
     id: 'exp-4',
     title: 'Senior Business Analyst',
-    company: 'Quantum Phinance Consulting',
-    location: 'Mumbai, India',
-    period: 'Jan 2020 – Dec 2021',
+    company: 'Quantum Phinance Consulting Pvt. Ltd.',
+    location: 'India',
+    period: 'Jan 2021 – Dec 2021',
     highlights: [
-      'Delivered automated reporting logic and KPI dashboards across ~100 financial assets, improving decision-making efficiency by 30% for risk and finance stakeholders.',
-      'Standardised 20+ BRDs, FRDs, and SOPs, reducing clarification cycles from 4–5 per change request to under 2 and improving on-time delivery by 20%.',
+      'Developed automated reporting workflows and KPI-driven analytics across approximately 100 financial assets, improving decision-making efficiency by 30%.',
+      'Performed quality assurance checks and resolved reporting discrepancies, reducing rebuild effort by 25% while maintaining reporting accuracy.',
     ],
-    tags: ['REPORTING', 'KPI DASHBOARDS', 'REQUIREMENTS', 'FINANCE'],
+    tags: ['REPORTING', 'KPI ANALYTICS', 'QA', 'FINANCE'],
+  },
+  {
+    id: 'exp-5',
+    title: 'Business Analyst',
+    company: 'Quantum Phinance Consulting Pvt. Ltd.',
+    location: 'India',
+    period: 'Jan 2020 – Dec 2020',
+    highlights: [
+      'Streamlined reporting processes, documentation and data validation across 20+ BRDs, FRDs and SOPs, reducing clarification cycles from 4-5 requests to fewer than 2.',
+    ],
+    tags: ['REQUIREMENTS', 'DOCUMENTATION', 'DATA VALIDATION'],
   },
 ];
 
 export const SKILL_CATEGORIES: SkillCategoryItem[] = [
   {
     id: 'skill-1',
-    categoryName: 'DATA PIPELINE ENGINEERING',
-    iconName: 'Workflow',
-    skills: ['Apache Airflow', 'Apache Spark / PySpark', 'Apache Kafka', 'Apache Flink', 'ETL / ELT Pipelines', 'Event-Driven & Near-Real-Time'],
+    categoryName: 'CLOUD DATA PLATFORMS',
+    iconName: 'Cloud',
+    skills: ['Snowflake', 'Databricks', 'Microsoft Fabric Lakehouse', 'Fabric Dataflows Gen2', 'AWS (S3, Lambda)', 'Azure Data Factory'],
   },
   {
     id: 'skill-2',
-    categoryName: 'ANALYTICS ENGINEERING & MODELING',
-    iconName: 'Layers',
-    skills: ['dbt (tests + source freshness)', 'Dimensional Modeling (Kimball)', 'Data Marts', 'Semantic Layer', 'Data Contracts', 'Governed Datasets'],
+    categoryName: 'DATA ENGINEERING',
+    iconName: 'Workflow',
+    skills: ['ELT / ETL Pipelines', 'dbt', 'Apache Airflow', 'Apache Spark', 'CDC (Delta Change Data Feed)', 'MERGE Upserts', 'Medallion Architecture', 'Data Lakehouse'],
   },
   {
     id: 'skill-3',
-    categoryName: 'CLOUD & DATA PLATFORMS',
-    iconName: 'Cloud',
-    skills: ['Snowflake', 'Databricks', 'AWS (Glue / Lambda / S3)', 'GCP BigQuery', 'Azure SQL', 'PostgreSQL · Docker'],
+    categoryName: 'DATA MODELLING',
+    iconName: 'Layers',
+    skills: ['Dimensional Modelling', 'Star & Snowflake Schemas', 'Data Marts', 'Semantic Layers', 'Warehouse Tables', 'Query Performance Tuning'],
   },
   {
     id: 'skill-4',
-    categoryName: 'LANGUAGES & SOFTWARE ENGINEERING',
+    categoryName: 'LANGUAGES',
     iconName: 'Code',
-    skills: ['Python', 'SQL', 'Snowflake / Databricks SQL', 'DAX', 'Clean Code · OOP', 'Refactoring · SDLC'],
+    skills: ['SQL', 'Snowflake SQL', 'Databricks SQL', 'Python', 'Pandas', 'REST APIs'],
   },
   {
     id: 'skill-5',
-    categoryName: 'DATA QUALITY & GOVERNANCE',
-    iconName: 'ShieldCheck',
-    skills: ['Automated Validation', 'Schema Testing', 'Source Freshness', 'Pipeline Observability', 'RBAC & Access Controls', 'CDC'],
+    categoryName: 'BI & VISUALISATION',
+    iconName: 'BarChart',
+    skills: ['Power BI (DAX, Power Query)', 'Semantic Models', 'Incremental Refresh', 'Row-Level Security', 'Tableau', 'KPI Frameworks'],
   },
   {
     id: 'skill-6',
-    categoryName: 'CI/CD & CONSUMPTION',
+    categoryName: 'VERSION CONTROL & DEVOPS',
     iconName: 'GitBranch',
-    skills: ['GitLab CI/CD', 'GitHub Actions', 'Azure DevOps', 'Terraform', 'Power BI · Tableau', 'Looker · Sigma'],
+    skills: ['Git', 'GitHub', 'GitLab CI/CD', 'CI/CD Workflows', 'Code Review', 'Technical Documentation'],
+  },
+  {
+    id: 'skill-7',
+    categoryName: 'DATA QUALITY & GOVERNANCE',
+    iconName: 'ShieldCheck',
+    skills: ['Data Validation', 'Schema Testing', 'Freshness & SLA Monitoring', 'Lineage Documentation', 'Metadata Management', 'RBAC & Audit Controls'],
+  },
+  {
+    id: 'skill-8',
+    categoryName: 'AI & ML DATA ENABLEMENT',
+    iconName: 'Database',
+    skills: ['ML-ready Datasets', 'Feature Tables', 'Synthetic Data Generation', 'AI-assisted Dev (Claude Code, Cursor)'],
   },
 ];
 
@@ -149,11 +176,11 @@ export const PROJECTS: ProjectItem[] = [
     name: 'Valorant Game Data Pipeline',
     context: 'Individual Case Study',
     description:
-      'A production-pattern ELT warehouse built around Valorant gameplay data. A statistically realistic simulation engine replaces absent match telemetry, covering match timelines, rank progression, and per-round credit economy — then a modular Python ELT pipeline loads it into a Dockerised PostgreSQL warehouse modelled with dbt.',
+      'A three-layer Python pipeline that ingests REST API metadata into structured dimension tables, then generates 730+ synthetic matches a year as an ML-ready dataset for 6 predictive use cases. The simulation covers match timelines, rank progression, and per-round credit economy, loaded into a Dockerised PostgreSQL warehouse modelled with dbt.',
     architectureBadge: 'ELT / DBT / POSTGRES',
     stats: [
-      { label: 'Simulated records', value: '~10,220' },
-      { label: 'dbt models', value: '24' },
+      { label: 'Synthetic matches / yr', value: '730+' },
+      { label: 'ML use cases', value: '6' },
       { label: 'Passing tests', value: '87 · 0 failures' },
     ],
     tech: ['Python', 'PostgreSQL', 'dbt', 'Docker', 'SQLAlchemy', 'pytest'],
@@ -181,11 +208,11 @@ GROUP BY 1, 2, 3
     name: 'Fashion Retail Intelligence Platform',
     context: 'Individual Case Study',
     description:
-      'Zero-cost enterprise analytics platform for fashion retail built on a full medallion architecture. A Python data generator produces ~1M rows across sales, inventory, returns, web events, and markdowns — loaded into Cloudflare R2 then transformed through DuckDB and Snowflake by 24 dbt models with SCD Type 2 surrogate keys, delivered as a static Next.js dashboard on Vercel that survives warehouse trial expiry.',
+      'A medallion pipeline on Snowflake and DuckDB with dbt, modelling silver and gold layers with tests, model contracts and lineage documentation across 6 conformed dimensions and 5 fact tables. 11 modelled tables across 5 business-ready data marts run as an idempotent Airflow DAG via astronomer-cosmos, released through GitLab CI/CD, and delivered as a static Next.js dashboard on Vercel.',
     architectureBadge: 'MEDALLION / DBT / SNOWFLAKE',
     stats: [
-      { label: 'Synthetic rows', value: '~1M' },
-      { label: 'dbt models', value: '24' },
+      { label: 'Conformed model', value: '6 dims · 5 facts' },
+      { label: 'Data marts', value: '5' },
       { label: 'Tests passing', value: '190 · 100%' },
     ],
     tech: ['Python', 'DuckDB', 'Snowflake', 'dbt', 'Airflow', 'Cloudflare R2', 'Next.js', 'GitHub Actions', 'Docker'],
@@ -267,23 +294,21 @@ export const EDUCATION: EducationItem[] = [
   {
     id: 'edu-2',
     degree: 'B.E., Electronics & Telecommunication Engineering',
-    school: 'University of Mumbai',
+    school: 'Mumbai University',
     location: 'India',
-    period: 'Aug 2015 – Jun 2019',
+    period: 'Aug 2015 – Jul 2019',
     grade: '6.7 / 10',
   },
 ];
 
 export const CERTIFICATIONS: CertificationItem[] = [
-  { id: 'cert-1', name: 'Data Engineer Associate', issuer: 'DataCamp · Mar 2025' },
-  { id: 'cert-2', name: 'Google Data Analytics', issuer: 'Coursera · May 2024' },
-  { id: 'cert-3', name: 'ETL Testing', issuer: 'Udemy · Apr 2024' },
-  { id: 'cert-4', name: 'Data Warehousing', issuer: 'Udemy · Feb 2024' },
+  { id: 'cert-1', name: 'Data Engineer Associate', issuer: 'DataCamp · Mar 2025 – Mar 2027' },
+  { id: 'cert-2', name: 'ETL Testing', issuer: 'Udemy · Apr 2024' },
 ];
 
 // Flat skill list for the resume modal "core tech" chips.
 export const CORE_TECH: string[] = [
-  'Python', 'SQL', 'PySpark', 'Snowflake', 'Databricks', 'dbt', 'Apache Airflow',
-  'Apache Spark', 'Kafka', 'AWS', 'GCP BigQuery', 'Azure SQL', 'Terraform',
-  'GitLab CI/CD', 'GitHub Actions', 'Power BI', 'Tableau', 'Docker',
+  'SQL', 'Python', 'Snowflake', 'Databricks', 'Microsoft Fabric', 'dbt', 'Apache Airflow',
+  'Apache Spark', 'Delta CDC', 'AWS', 'Azure Data Factory', 'GitLab CI/CD', 'Git',
+  'Power BI', 'Tableau', 'Pandas',
 ];
